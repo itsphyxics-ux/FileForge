@@ -9,7 +9,7 @@ Run these commands in PowerShell from the project folder:
 
 ```powershell
 mkdir test-output
-python .\FileForge.py -a 5 -cc -p .\test-output
+python .\src\fileforge\FileForge.py -a 5 -cc -p .\test-output
 ```
 
 - `-a 5` sets the number of files to generate.
